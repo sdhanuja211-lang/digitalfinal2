@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stackly-Home</title>
+    <link rel="stylesheet" href="./style2.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- <button class="exit"><a href="error.html">Back</a></button> -->
+    <button style="margin: 20px; background-color: #1e3a8a; color: white; border: none; padding: 5px 10px;">
+  <a href="error2.html" style="text-decoration: none; color: white; border: none;">GO Back</a>
+</button>
+    
+<!-- ===== DASHBOARD START ===== -->
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="dashboard-sidebar">
+        <h2 class="logo">Stackly</h2>
+        <ul>
+            <li><a href="#">Dashboard</a></li>
+            <li><a href="#">Campaigns</a></li>
+            <li><a href="#">Analytics</a></li>
+            <li><a href="#">Reports</a></li>
+            <li><a href="#">Settings</a></li>
+        </ul>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <div class="dashboard-main">
+
+        <!-- HEADER -->
+        <header class="dashboard-header">
+            <h1>Welcome, Arun</h1>
+            <div class="dashboard-actions">
+                <input type="search" placeholder="Search...">
+                <button>Profile</button>
+            </div>
+        </header>
+
+        <!-- STATS CARDS -->
+        <section class="stats-cards">
+            <div class="card">
+                <h3>Total Revenue</h3>
+                <p>$45,320</p>
+            </div>
+            <div class="card">
+                <h3>New Leads</h3>
+                <p>1,250</p>
+            </div>
+            <div class="card">
+                <h3>Website Traffic</h3>
+                <p>12,430</p>
+            </div>
+            <div class="card">
+                <h3>Conversions</h3>
+                <p>320</p>
+            </div>
+        </section>
+
+        <!-- CHARTS SECTION -->
+        <section class="charts-section">
+            <div class="chart-card">
+                <canvas id="lineChart"></canvas>
+            </div>
+            <div class="chart-card">
+                <canvas id="pieChart"></canvas>
+            </div>
+            <div class="chart-card">
+                <canvas id="barChart"></canvas>
+            </div>
+        </section>
+
+        <!-- RECENT CAMPAIGNS TABLE -->
+        <section class="table-section">
+            <h2>Recent Campaigns</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Campaign</th>
+                        <th>Type</th>
+                        <th>Leads</th>
+                        <th>Budget</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Google Ads Q1</td>
+                        <td>PPC</td>
+                        <td>320</td>
+                        <td>$4,500</td>
+                        <td>Active</td>
+                    </tr>
+                    <tr>
+                        <td>SEO Optimization</td>
+                        <td>Organic</td>
+                        <td>180</td>
+                        <td>$2,300</td>
+                        <td>Completed</td>
+                    </tr>
+                    <tr>
+                        <td>Facebook Campaign</td>
+                        <td>Social</td>
+                        <td>120</td>
+                        <td>$1,800</td>
+                        <td>Active</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </div>
+
+</div>
+<!-- ===== DASHBOARD END ===== -->
+
+<script>
+window.onload = function() {
+
+    // LINE CHART
+    const lineCtx = document.getElementById('lineChart').getContext('2d');
+    const lineChart = new Chart(lineCtx, {
+        type: 'line',
+        data: {
+            labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'],
+            datasets: [{
+                label: 'Website Traffic',
+                data: [1200, 1900, 3000, 2500, 4000, 4500],
+                borderColor: '#ff4d4d',
+                backgroundColor: 'rgba(255, 77, 77, 0.2)',
+                tension: 0.3,
+            }]
+        }
+    });
+
+    // PIE CHART
+    const pieCtx = document.getElementById('pieChart').getContext('2d');
+    const pieChart = new Chart(pieCtx, {
+        type: 'pie',
+        data: {
+            labels: ['Organic', 'PPC', 'Social Media', 'Referral'],
+            datasets: [{
+                label: 'Traffic Sources',
+                data: [45, 25, 20, 10],
+                backgroundColor: ['#ff4d4d', '#ff9900', '#33cc33', '#3399ff']
+            }]
+        }
+    });
+
+    // BAR CHART
+    const barCtx = document.getElementById('barChart').getContext('2d');
+    const barChart = new Chart(barCtx, {
+        type: 'bar',
+        data: {
+            labels: ['Google Ads', 'Facebook', 'Instagram', 'LinkedIn'],
+            datasets: [{
+                label: 'Leads Generated',
+                data: [120, 90, 75, 50],
+                backgroundColor: '#ff4d4d'
+            }]
+        },
+        options: {
+            responsive: true,
+            plugins: {
+                legend: { display: false }
+            }
+        }
+    });
+
+};
+</script>
+
+
+
+
+
+
+    
+</body>
+</html>

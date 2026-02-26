@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stackly-Home</title>
+    <link rel="stylesheet" href="./style2.css">
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"
+        integrity="sha512-A7AYk1fGKX6S2SsHywmPkrnzTZHrgiVT7GcQkLGDe2ev0aWb8zejytzS8wjo7PGEXKqJOrjQ4oORtnimIRZBtw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+        integrity="sha512-1cK78a1o+ht2JcaW6g8OXYwqpev9+6GqOkz9xmBN9iUUhIndKtxwILGWYOSibOKjLsEdjyjZvYDq/cZwNeak0w=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        @media (max-width: 1024px) {
+            .login-box {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+
+
+    <div class="header">
+                      <div class="headerimg">
+    <a href="./home2.html">
+        <img src="./photo/imagehead-home2.png" alt="Stackly Logo">
+    </a>
+</div>
+        <nav>
+            <ul>
+                <li style="list-style:none; position:relative;">
+                    <!-- Main Home link -->
+                    <a href="./home2.html">HOME</a>
+
+                    <!-- Dropdown toggle -->
+                    <span onclick="toggleMenu(event)" style="cursor:pointer; margin-left:5px;">
+                        <!-- Simple down arrow SVG -->
+                        <svg width="12" height="12" viewBox="0 0 24 24">
+                            <path d="M7 10l5 5 5-5H7z" fill="white" />
+                        </svg>
+                    </span>
+
+                    <!-- Submenu -->
+                    <ul id="menu" hidden
+                        style="position:absolute; top:100%; left:0; background-color: #a0c705; border:1px solid #ccc; padding:5px 10px; margin:0; width: 100px;">
+                        <li><a href="./index.html">Home 1</a></li>
+                        <li><a href="./home2.html">Home 2</a></li>
+                    </ul>
+                </li>
+                <li><a href="./about2.html">ABOUT </a></li>
+                <li><a href="./service2.html">SERVICE </a></li>
+                <li><a href="./dashboard2.html">DASHBOARD </a></li>
+                <li><a href="./contact2.html">CONTACT </a></li>
+            </ul>
+        </nav>
+
+        <div class="menu-toggle">
+            <!-- Hamburger Icon -->
+            <svg class="menu-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                <path d="M96 160h448M96 320h448M96 480h448" stroke="white" stroke-width="60" stroke-linecap="round" />
+            </svg>
+
+            <!-- Close Icon -->
+            <svg class="close-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                <path
+                    d="M55.1 73.1 73.1 55.1 192 174l118.9-118.9 18 18L210 192l118.9 118.9-18 18L192 210 73.1 328.9l-18-18L174 192 55.1 73.1z" />
+            </svg>
+        </div>
+
+        <nav class="login-box" style="display: flex; justify-content: center; align-items: center; gap: 20px;">
+
+            <div class="headerbutton">
+                <button><a href="./error2.html">GET A QUOTE</a></button>
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 512 512"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                    <path
+                        d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z" />
+                </svg>
+            </div>
+            <a href="./signin2.html" class="headerbutton"
+                style="text-decoration: none; color: #fff; padding: 12px 10px ; font-family: 'Times New Roman', Times, serif;font-weight: 500;">LOGIN</a>
+        </nav>
+    </div>
+
+
+
+    <aside>
+        <nav class="navbar">
+            <ul>
+                <li style="list-style:none; position:relative;">
+                    <!-- Main Home link -->
+                    <a href="./home2.html">HOME</a>
+
+                    <!-- Dropdown toggle -->
+                    <span onclick="toggleMenu(event)" style="cursor:pointer; margin-left:5px;">
+                        <!-- Simple down arrow SVG -->
+                        <svg width="12" height="12" viewBox="0 0 24 24">
+                            <path d="M7 10l5 5 5-5H7z" fill="white" />
+                        </svg>
+                    </span>
+
+                    <!-- Submenu -->
+                    <ul id="menu" hidden
+                        style="position:absolute; top:100%; left:0; background-color: #a0c705; border:1px solid #ccc; padding:5px 10px; margin:0; width: 100px;">
+                        <li><a href="./index.html">Home 1</a></li>
+                        <li><a href="./home2.html">Home 2</a></li>
+                    </ul>
+                </li>
+                <!-- <li><a href="./home2.html">HOME </a></li> -->
+                <li><a href="./about2.html">ABOUT </a></li>
+                <li><a href="./service2.html">SERVICE </a></li>
+                <li><a href="./dashboard2.html">DASHBOARD </a></li>
+                <li><a href="./contact2.html">CONTACT </a></li>
+            </ul>
+        </nav>
+        <nav style="display: flex; flex-direction: column; justify-content: start; align-items: start;gap: 15px;">
+
+            <div class="headerbutton2">
+                <button><a href="./error2.html">GET A QUOTE</a></button>
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 512 512"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                    <path
+                        d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z" />
+                </svg>
+            </div>
+            <a href="./signin2.html"
+                style="background-color: #a0c706; padding: 14px 10px; text-decoration: none; color: #fff; font-family: 'Times New Roman', Times, serif;font-weight: 500;">LOGIN</a>
+        </nav>
+    </aside>
+
+
+
+
+    <!-- ===== SERVICES PAGE BANNER START ===== -->
+    <section class="services-banner">
+        <div data-aos="fade-up" class="services-overlay">
+            <h1>Our Digital Marketing Services</h1>
+            <p>
+                We provide performance-driven marketing solutions designed
+                to increase traffic, generate leads, and maximize ROI.
+            </p>
+        </div>
+    </section>
+    <!-- ===== SERVICES PAGE BANNER END ===== -->
+
+
+    <!-- ===== SERVICE DETAILS SECTION START ===== -->
+    <section class="service-details">
+
+        <!-- Service 1 -->
+        <div class="service-row">
+            <div data-aos="fade-up" class="service-text">
+                <h2>Search Engine Optimization (SEO)</h2>
+                <p>
+                    Improve your search rankings and drive high-quality organic traffic
+                    with our advanced SEO strategies. We focus on keyword research,
+                    technical optimization, and authority building.
+                </p>
+                <ul>
+                    <li>✔ Keyword Research</li>
+                    <li>✔ On-Page Optimization</li>
+                    <li>✔ Technical SEO</li>
+                    <li>✔ Link Building</li>
+                </ul>
+            </div>
+            <div data-aos="fade-up" class="service-image">
+                <img src="./photo/seo.jpeg" alt="SEO Service">
+            </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-row reverse">
+            <div data-aos="fade-up" class="service-text">
+                <h2>Performance Marketing</h2>
+                <p>
+                    We create high-converting paid advertising campaigns on Google
+                    and social platforms to maximize ROI and drive consistent growth.
+                </p>
+                <ul>
+                    <li>✔ Google Ads</li>
+                    <li>✔ Meta Ads</li>
+                    <li>✔ Conversion Tracking</li>
+                    <li>✔ ROI Optimization</li>
+                </ul>
+            </div>
+            <div data-aos="fade-up" class="service-image">
+                <img src="./photo/pop.jpeg" alt="PPC Service">
+            </div>
+        </div>
+
+    </section>
+    <!-- ===== SERVICE DETAILS SECTION END ===== -->
+
+
+
+    <!-- ===== PROCESS SECTION START ===== -->
+    <section data-aos="fade-up" class="process-section">
+
+        <div class="process-header">
+            <h2>Our Proven Work Process</h2>
+            <p>We follow a structured and strategic approach to deliver measurable results.</p>
+        </div>
+
+        <div class="process-container">
+
+            <div data-aos="fade-up" class="process-card">
+                <div class="process-number">01</div>
+                <h3>Research & Strategy</h3>
+                <p>We analyze your business, competitors, and audience to create a strong marketing foundation.</p>
+            </div>
+
+            <div data-aos="fade-up" class="process-card">
+                <div class="process-number">02</div>
+                <h3>Planning & Execution</h3>
+                <p>Our team builds campaigns and implements advanced digital marketing strategies.</p>
+            </div>
+
+            <div data-aos="fade-up" class="process-card">
+                <div class="process-number">03</div>
+                <h3>Optimization</h3>
+                <p>We continuously monitor performance and optimize campaigns for better ROI.</p>
+            </div>
+
+            <div data-aos="fade-up" class="process-card">
+                <div class="process-number">04</div>
+                <h3>Reporting & Growth</h3>
+                <p>Transparent reporting and data-driven insights to scale your business consistently.</p>
+            </div>
+
+        </div>
+
+    </section>
+    <!-- ===== PROCESS SECTION END ===== -->
+
+
+
+    <!-- ===== INDUSTRIES SECTION START ===== -->
+    <section class="industries-section">
+
+        <div data-aos="fade-up" class="industries-header">
+            <h2>Industries We Serve</h2>
+            <p>We deliver tailored digital marketing solutions across diverse industries.</p>
+        </div>
+
+        <div class="industries-grid">
+
+            <div class="industry-card">
+                <div data-aos="fade-up" class="industry-icon"><svg xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 576 512"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                        <path
+                            d="M128 64c0-35.3 28.7-64 64-64L384 0c35.3 0 64 28.7 64 64l0 64 64 0c35.3 0 64 28.7 64 64l0 256c0 35.3-28.7 64-64 64L64 512c-35.3 0-64-28.7-64-64L0 192c0-35.3 28.7-64 64-64l64 0 0-64zM272 352c-17.7 0-32 14.3-32 32l0 80 96 0 0-80c0-17.7-14.3-32-32-32l-32 0zM128 368l0-32c0-8.8-7.2-16-16-16l-32 0c-8.8 0-16 7.2-16 16l0 32c0 8.8 7.2 16 16 16l32 0c8.8 0 16-7.2 16-16zM112 256c8.8 0 16-7.2 16-16l0-32c0-8.8-7.2-16-16-16l-32 0c-8.8 0-16 7.2-16 16l0 32c0 8.8 7.2 16 16 16l32 0zM512 368l0-32c0-8.8-7.2-16-16-16l-32 0c-8.8 0-16 7.2-16 16l0 32c0 8.8 7.2 16 16 16l32 0c8.8 0 16-7.2 16-16zM496 256c8.8 0 16-7.2 16-16l0-32c0-8.8-7.2-16-16-16l-32 0c-8.8 0-16 7.2-16 16l0 32c0 8.8 7.2 16 16 16l32 0zM264 104l0 32-32 0c-8.8 0-16 7.2-16 16l0 16c0 8.8 7.2 16 16 16l32 0 0 32c0 8.8 7.2 16 16 16l16 0c8.8 0 16-7.2 16-16l0-32 32 0c8.8 0 16-7.2 16-16l0-16c0-8.8-7.2-16-16-16l-32 0 0-32c0-8.8-7.2-16-16-16l-16 0c-8.8 0-16 7.2-16 16z" />
+                    </svg>
+                </div>
+                <h3>Healthcare</h3>
+                <p>Patient acquisition strategies and medical branding solutions.</p>
+            </div>
+
+            <div data-aos="fade-up" class="industry-card">
+                <div class="industry-icon"><svg xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 512 512"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                        <path
+                            d="M240 6.1c9.1-8.2 22.9-8.2 32 0l232 208c9.9 8.8 10.7 24 1.8 33.9s-24 10.7-33.9 1.8l-8-7.2 0 205.3c0 35.3-28.7 64-64 64l-288 0c-35.3 0-64-28.7-64-64l0-205.3-8 7.2c-9.9 8.8-25 8-33.9-1.8s-8-25 1.8-33.9L240 6.1zm16 50.1L96 199.7 96 448c0 8.8 7.2 16 16 16l48 0 0-104c0-39.8 32.2-72 72-72l48 0c39.8 0 72 32.2 72 72l0 104 48 0c8.8 0 16-7.2 16-16l0-248.3-160-143.4zM208 464l96 0 0-104c0-13.3-10.7-24-24-24l-48 0c-13.3 0-24 10.7-24 24l0 104z" />
+                    </svg></div>
+                <h3>Real Estate</h3>
+                <p>Lead generation campaigns for property sales and rentals.</p>
+            </div>
+
+
+            <div data-aos="fade-up" class="industry-card">
+                <div class="industry-icon"><svg xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 512 512"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                        <path
+                            d="M403.5 455.4c-42.6 31.7-94.4 48.7-147.5 48.6-137.2 0-248-111-248-248 0-137.2 111-248 248-248 61.2-.1 120.2 22.6 165.7 63.5 .6 .5 .9 1.2 1.1 1.9s.1 1.5-.3 2.2-.8 1.3-1.5 1.6-1.4 .5-2.2 .4c-18.8-2.5-37.7-3.7-56.7-3.7-129.4 0-222.4 53.5-222.4 155.4 0 109 92.1 145.9 176.8 178.7 33.6 13 65.4 25.4 87 41.6 .4 .3 .8 .8 1.1 1.3s.4 1 .4 1.6-.1 1.1-.4 1.6-.6 .9-1.1 1.3l-.1 0zM503 233.1c-.1-.9-.5-1.8-1.3-2.4-51.8-43-93.6-60.5-144.5-60.5-84.1 0-80.3 52.2-80.3 53.6 0 42.6 52.1 62 112.3 84.5 31.1 11.6 63.2 23.6 92.7 39.9 .4 .2 .9 .4 1.4 .4s1 0 1.5-.2 .9-.4 1.3-.8 .6-.8 .8-1.2c14.1-36 19.5-74.8 16-113.3z" />
+                    </svg></div>
+                <h3>E-Commerce</h3>
+                <p>Performance-driven ads to boost online sales and conversions.</p>
+            </div>
+
+            <div data-aos="fade-up" class="industry-card">
+                <div class="industry-icon"><svg xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 576 512"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                        <path
+                            d="M48 195.8l209.2 86.1c9.8 4 20.2 6.1 30.8 6.1s21-2.1 30.8-6.1l242.4-99.8c9-3.7 14.8-12.4 14.8-22.1s-5.8-18.4-14.8-22.1L318.8 38.1C309 34.1 298.6 32 288 32s-21 2.1-30.8 6.1L14.8 137.9C5.8 141.6 0 150.3 0 160L0 456c0 13.3 10.7 24 24 24s24-10.7 24-24l0-260.2zm48 71.7L96 384c0 53 86 96 192 96s192-43 192-96l0-116.6-142.9 58.9c-15.6 6.4-32.2 9.7-49.1 9.7s-33.5-3.3-49.1-9.7L96 267.4z" />
+                    </svg></div>
+
+                <h3>Education</h3>
+                <p>Student enrollment marketing for schools and institutions.</p>
+            </div>
+
+            <div data-aos="fade-up" class="industry-card">
+                <div class="industry-icon"><svg xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 512 512"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                        <path
+                            d="M63.9 14.4C63.1 6.2 56.2 0 48 0s-15.1 6.2-16 14.3L17.9 149.7c-1.3 6-1.9 12.1-1.9 18.2 0 45.9 35.1 83.6 80 87.7L96 480c0 17.7 14.3 32 32 32s32-14.3 32-32l0-224.4c44.9-4.1 80-41.8 80-87.7 0-6.1-.6-12.2-1.9-18.2L223.9 14.3C223.1 6.2 216.2 0 208 0s-15.1 6.2-15.9 14.4L178.5 149.9c-.6 5.7-5.4 10.1-11.1 10.1-5.8 0-10.6-4.4-11.2-10.2L143.9 14.6C143.2 6.3 136.3 0 128 0s-15.2 6.3-15.9 14.6L99.8 149.8c-.5 5.8-5.4 10.2-11.2 10.2-5.8 0-10.6-4.4-11.1-10.1L63.9 14.4zM448 0C432 0 320 32 320 176l0 112c0 35.3 28.7 64 64 64l32 0 0 128c0 17.7 14.3 32 32 32s32-14.3 32-32l0-448c0-17.7-14.3-32-32-32z" />
+                    </svg></div>
+
+                <h3>Restaurants</h3>
+                <p>Local SEO and social media campaigns to increase foot traffic.</p>
+            </div>
+
+            <div data-aos="fade-up" class="industry-card">
+                <div class="industry-icon"><svg xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 512 512"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                        <path
+                            d="M32 32C14.3 32 0 46.3 0 64L0 432c0 26.5 21.5 48 48 48l416 0c26.5 0 48-21.5 48-48l0-279.8c0-18.2-19.4-29.7-35.4-21.1l-156.6 84.3 0-63.2c0-18.2-19.4-29.7-35.4-21.1L128 215.4 128 64c0-17.7-14.3-32-32-32L32 32z" />
+                    </svg></div>
+                <h3>Corporate</h3>
+                <p>Brand awareness and B2B marketing solutions.</p>
+            </div>
+
+        </div>
+
+    </section>
+    <!-- ===== INDUSTRIES SECTION END ===== -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- ===== FOOTER SECTION START ===== -->
+    <footer class="footer">
+        <div data-aos="fade-up" class="footer-container">
+            
+
+            <!-- Column 1 -->
+            <div class="footer-col">
+                 <a href="./home2.html">
+    <img src="./photo/imagehead-home2.png" alt="Stackly Logo" class="footer-logo">
+</a>
+                
+                <p>
+                    We deliver growth-driven digital marketing solutions that help brands
+                    scale faster and dominate their industry.
+                </p>
+                <div class="social-icons">
+                    <a href="error2.html"><svg xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 448 512"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                            <path
+                                d="M380.9 97.1c-41.9-42-97.7-65.1-157-65.1-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480 117.7 449.1c32.4 17.7 68.9 27 106.1 27l.1 0c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3 18.6-68.1-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1s56.2 81.2 56.1 130.5c0 101.8-84.9 184.6-186.6 184.6zM325.1 300.5c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8s-14.3 18-17.6 21.8c-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7 .9-6.9-.5-9.7s-12.5-30.1-17.1-41.2c-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2s-9.7 1.4-14.8 6.9c-5.1 5.6-19.4 19-19.4 46.3s19.9 53.7 22.6 57.4c2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4s4.6-24.1 3.2-26.4c-1.3-2.5-5-3.9-10.5-6.6z" />
+                        </svg></i></a>
+                    <a href="error2.html"><svg xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 448 512"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                            <path
+                                d="M224.3 141a115 115 0 1 0 -.6 230 115 115 0 1 0 .6-230zm-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1 -.6-149.2zm93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1 -53.6 0zm129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z" />
+                        </svg></i></a>
+                    <a href="error2.html"><svg xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 512 512"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                            <path
+                                d="M512 256C512 114.6 397.4 0 256 0S0 114.6 0 256C0 376 82.7 476.8 194.2 504.5l0-170.3-52.8 0 0-78.2 52.8 0 0-33.7c0-87.1 39.4-127.5 125-127.5 16.2 0 44.2 3.2 55.7 6.4l0 70.8c-6-.6-16.5-1-29.6-1-42 0-58.2 15.9-58.2 57.2l0 27.8 83.6 0-14.4 78.2-69.3 0 0 175.9C413.8 494.8 512 386.9 512 256z" />
+                        </svg></a>
+                    <a href="error2.html"><svg xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 448 512"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                            <path
+                                d="M64 32C28.7 32 0 60.7 0 96L0 416c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-320c0-35.3-28.7-64-64-64L64 32zM351.3 199.3c0 86.7-66 186.6-186.6 186.6-37.2 0-71.7-10.8-100.7-29.4 5.3 .6 10.4 .8 15.8 .8 30.7 0 58.9-10.4 81.4-28-28.8-.6-53-19.5-61.3-45.5 10.1 1.5 19.2 1.5 29.6-1.2-30-6.1-52.5-32.5-52.5-64.4l0-.8c8.7 4.9 18.9 7.9 29.6 8.3-9-6-16.4-14.1-21.5-23.6s-7.8-20.2-7.7-31c0-12.2 3.2-23.4 8.9-33.1 32.3 39.8 80.8 65.8 135.2 68.6-9.3-44.5 24-80.6 64-80.6 18.9 0 35.9 7.9 47.9 20.7 14.8-2.8 29-8.3 41.6-15.8-4.9 15.2-15.2 28-28.8 36.1 13.2-1.4 26-5.1 37.8-10.2-8.9 13.1-20.1 24.7-32.9 34 .2 2.8 .2 5.7 .2 8.5z" />
+                        </svg></i></a>
+                </div>
+            </div>
+
+            <!-- Column 2 -->
+            <div class="footer-col">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="./error2.html">SEO Optimization</a></li>
+                    <li><a href="./error2.html">Social Media Marketing</a></li>
+                    <li><a href="./error2.html">PPC Advertising</a></li>
+                    <li><a href="./error2.html">Content Marketing</a></li>
+                    <li><a href="./error2.html">Email Marketing</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3 -->
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="./Home2.html">Home</a></li>
+                    <li><a href="./about2.html">About Us</a></li>
+                    <li><a href="./service2.html">Services</a></li>
+                    <li><a href="./contact2.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4 -->
+            <div class="footer-col">
+                <h3>Newsletter</h3>
+                <p>Subscribe to get latest updates and marketing insights.</p>
+                <form class="newsletter">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit"> <a href="./error.html">Subscribe</a></button>
+                </form>
+            </div>
+
+        </div>
+         <div class="footer-map">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3907.1616098770783!2d78.17140487481913!3d11.682956588526354!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3babefef7fd970bb%3A0xe11aef1a71994f9!2sStackly!5e0!3m2!1sen!2sin!4v1770871595262!5m2!1sen!2sin"
+                style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Stackly Digital Marketing. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <!-- ===== FOOTER SECTION END ===== -->
+
+
+
+
+
+
+
+    <script src="./script.js"></script>
+    <script src="./script1.js"></script>
+
+</body>
+
+</html>
